@@ -1,0 +1,12 @@
+{
+  "goHome": "Ana sayfaya git",
+  "tryAgain": "Tekrar dene",
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "message": "Aradığınız sayfa mevcut değil veya taşınmış."
+  },
+  "server": {
+    "title": "Bir şeyler ters gitti",
+    "message": "Bizden kaynaklanan beklenmeyen bir hata oluştu. Lütfen birazdan tekrar deneyin."
+  }
+}

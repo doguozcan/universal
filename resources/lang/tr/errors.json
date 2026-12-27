@@ -1,0 +1,6 @@
+{
+  "E_INVALID_CREDENTIALS": "E-posta veya şifre hatalı.",
+  "E_UNAUTHORIZED_ACCESS": "Devam etmek için lütfen giriş yapın.",
+  "E_BAD_CSRF_TOKEN": "Oturumunuzun süresi doldu. Lütfen tekrar deneyin.",
+  "E_VALIDATION_ERROR": "{count, plural, other {# alanı kontrol etmeniz gerekiyor}}."
+}

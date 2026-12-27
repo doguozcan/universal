@@ -1,0 +1,6 @@
+{
+  "E_INVALID_CREDENTIALS": "E-mail ou mot de passe incorrect.",
+  "E_UNAUTHORIZED_ACCESS": "Veuillez vous connecter pour continuer.",
+  "E_BAD_CSRF_TOKEN": "Votre session a expiré. Veuillez réessayer.",
+  "E_VALIDATION_ERROR": "{count, plural, one {# champ est à corriger} other {# champs sont à corriger}}."
+}

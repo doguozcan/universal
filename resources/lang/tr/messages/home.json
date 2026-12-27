@@ -1,0 +1,11 @@
+{
+  "badge": "Başlangıç kiti",
+  "title": "Universal ile daha hızlı geliştirin",
+  "tagline": "Türkçe, İngilizce ve Fransızca konuşan modern bir full-stack başlangıç kiti.",
+  "stack": {
+    "inertia": "Adonis ile Vue arasında kusursuz bir köprü; sunucu taraflı yönlendirmeyle SPA deneyimi sunar.",
+    "vue": "Reaktif kullanıcı arayüzleri geliştirmek için kolay öğrenilen, hızlı ve esnek bir framework.",
+    "adonis": "Sağlam sunucu uygulamaları için backend odaklı, her şeyi içinde ve tip güvenli bir framework.",
+    "nuxtUi": "Özenle tasarlanmış, erişilebilir ve özelleştirilebilir arayüz bileşenleri."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "badge": "Kit de démarrage",
+  "title": "Développez plus vite avec Universal",
+  "tagline": "Un kit full-stack moderne qui parle français, anglais et turc.",
+  "stack": {
+    "inertia": "Un pont transparent entre Adonis et Vue, pour une expérience SPA avec un routage côté serveur.",
+    "vue": "Un framework accessible, performant et polyvalent pour créer des interfaces réactives.",
+    "adonis": "Un framework orienté backend, complet et typé pour créer des applications serveur robustes.",
+    "nuxtUi": "Une collection de composants d’interface élégants, accessibles et personnalisables."
+  }
+}

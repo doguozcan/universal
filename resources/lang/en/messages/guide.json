@@ -1,0 +1,67 @@
+{
+  "title": "Build your first feature: Notes",
+  "description": "Follow these steps to add a page where signed-in users create and delete their own notes. Tick each step as you finish it.",
+  "progress": "{done} / {total} done",
+  "step": "Step {number}",
+  "expected": "Expected:",
+  "copy": "Copy",
+  "copied": "Copied",
+  "copyCommand": "Copy command",
+  "steps": {
+    "model": {
+      "title": "Generate the Note model, migration, controller and transformer",
+      "description": "Run this in a terminal, from the project root.",
+      "result": "Four \"DONE: create\" lines: app/models/note.ts, database/migrations/<timestamp>_create_notes_table.ts, app/transformers/note_transformer.ts and app/controllers/notes_controller.ts."
+    },
+    "migration": {
+      "title": "Describe the notes table",
+      "description": "Replace the generated migration so each note has an owner, a title and an optional body. Deleting a user also deletes their notes."
+    },
+    "migrate": {
+      "title": "Create the table",
+      "description": "Runs the migration against the SQLite database in tmp/db.sqlite3.",
+      "result": "\"Schema classes generated\". database/schema.ts now has a NoteSchema class with id, userId, title, content, createdAt and updatedAt; app/models/note.ts already extends it."
+    },
+    "validator": {
+      "title": "Validate the form input",
+      "description": "Generate a validator, then replace its contents. A title must be 3 to 100 characters."
+    },
+    "transformer": {
+      "title": "Choose what the frontend receives",
+      "description": "The transformer picks which fields are sent to the page. The dev server turns it into a Data.Note type you can use in Vue."
+    },
+    "controller": {
+      "title": "Write the controller",
+      "description": "List the signed-in user's notes, create one, and delete one. Every query is scoped to auth.user, so nobody can see or delete someone else's notes."
+    },
+    "routes": {
+      "title": "Register the routes",
+      "description": "Add these three lines inside the group that uses middleware.auth(), right under the sign-out route.",
+      "result": "node ace list:routes shows notes.index, notes.store and notes.destroy."
+    },
+    "translations": {
+      "title": "Add the texts",
+      "description": "Create these three translation files. Then add notes to the Messages type, so that t() knows the new keys, and restart the dev server: translation files are read at startup."
+    },
+    "page": {
+      "title": "Build the page",
+      "description": "Scaffold the page (the generator saves it as notes/index.vue, matching the controller), then replace its contents. It uses useForm from Inertia with the Nuxt UI components UForm, UInput and UTextarea, and router.delete for the trash button."
+    },
+    "menu": {
+      "title": "Link it from the navigation bar",
+      "description": "Add this entry to the items array, right after the Dashboard entry, so Notes shows in the header and in the mobile menu."
+    },
+    "tryIt": {
+      "title": "Try it in the browser",
+      "description": "Open http://localhost:3333/notes (or click Notes in the navigation bar) and check each behavior.",
+      "checks": {
+        "tooShort": "Type \"Hi\" as the title and save: the field turns red with an error in your language and nothing is saved.",
+        "create": "Enter a longer title and some content, then save: a \"Note created!\" toast appears, the form clears, and the note shows below with its date.",
+        "delete": "Click the trash icon on the note: a \"Note deleted!\" toast appears and the list is empty again.",
+        "language": "Switch the language in the header: the texts and the date follow it at once.",
+        "signOut": "Sign out and open /notes: you are sent to the sign-in page.",
+        "typecheck": "Optional: run npm run typecheck. It finishes with no errors."
+      }
+    }
+  }
+}

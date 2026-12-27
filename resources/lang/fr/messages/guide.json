@@ -1,0 +1,67 @@
+{
+  "title": "Créez votre première fonctionnalité : les notes",
+  "description": "Suivez ces étapes pour ajouter une page où les utilisateurs connectés créent et suppriment leurs propres notes. Cochez chaque étape terminée.",
+  "progress": "{done} / {total} terminées",
+  "step": "Étape {number}",
+  "expected": "Résultat attendu :",
+  "copy": "Copier",
+  "copied": "Copié",
+  "copyCommand": "Copier la commande",
+  "steps": {
+    "model": {
+      "title": "Générez le modèle Note, la migration, le contrôleur et le transformer",
+      "description": "Exécutez cette commande dans un terminal, à la racine du projet.",
+      "result": "Quatre lignes \"DONE: create\" : app/models/note.ts, database/migrations/<timestamp>_create_notes_table.ts, app/transformers/note_transformer.ts et app/controllers/notes_controller.ts."
+    },
+    "migration": {
+      "title": "Décrivez la table notes",
+      "description": "Remplacez la migration générée pour que chaque note ait un propriétaire, un titre et un contenu facultatif. Supprimer un utilisateur supprime aussi ses notes."
+    },
+    "migrate": {
+      "title": "Créez la table",
+      "description": "Exécute la migration sur la base SQLite tmp/db.sqlite3.",
+      "result": "\"Schema classes generated\". database/schema.ts contient maintenant une classe NoteSchema avec id, userId, title, content, createdAt et updatedAt ; app/models/note.ts en hérite déjà."
+    },
+    "validator": {
+      "title": "Validez les données du formulaire",
+      "description": "Générez un validateur, puis remplacez son contenu. Un titre doit contenir de 3 à 100 caractères."
+    },
+    "transformer": {
+      "title": "Choisissez ce que reçoit le frontend",
+      "description": "Le transformer choisit les champs envoyés à la page. Le serveur de développement en fait un type Data.Note utilisable dans Vue."
+    },
+    "controller": {
+      "title": "Écrivez le contrôleur",
+      "description": "Listez les notes de l’utilisateur connecté, créez-en une et supprimez-en une. Chaque requête est limitée à auth.user : personne ne peut voir ni supprimer les notes d’un autre."
+    },
+    "routes": {
+      "title": "Déclarez les routes",
+      "description": "Ajoutez ces trois lignes dans le groupe qui utilise middleware.auth(), juste sous la route sign-out.",
+      "result": "node ace list:routes affiche notes.index, notes.store et notes.destroy."
+    },
+    "translations": {
+      "title": "Ajoutez les textes",
+      "description": "Créez ces trois fichiers de traduction. Ajoutez ensuite notes au type Messages pour que t() connaisse les nouvelles clés, puis redémarrez le serveur de développement : les traductions sont lues au démarrage."
+    },
+    "page": {
+      "title": "Créez la page",
+      "description": "Générez la page (la commande l’enregistre sous notes/index.vue, comme dans le contrôleur), puis remplacez son contenu. Elle utilise useForm d’Inertia avec les composants UForm, UInput et UTextarea de Nuxt UI, et router.delete pour le bouton de suppression."
+    },
+    "menu": {
+      "title": "Ajoutez un lien dans la barre de navigation",
+      "description": "Ajoutez cette entrée au tableau items, juste après celle du tableau de bord, pour afficher les notes dans l’en-tête et le menu mobile."
+    },
+    "tryIt": {
+      "title": "Essayez dans le navigateur",
+      "description": "Ouvrez http://localhost:3333/notes (ou cliquez sur Notes dans la barre de navigation) et vérifiez chaque comportement.",
+      "checks": {
+        "tooShort": "Saisissez \"Hi\" comme titre et enregistrez : le champ devient rouge avec une erreur dans votre langue et rien n’est enregistré.",
+        "create": "Saisissez un titre plus long et du contenu, puis enregistrez : la notification \"Note créée !\" apparaît, le formulaire se vide et la note s’affiche avec sa date.",
+        "delete": "Cliquez sur la corbeille de la note : la notification \"Note supprimée !\" apparaît et la liste est de nouveau vide.",
+        "language": "Changez la langue dans l’en-tête : les textes et la date s’adaptent aussitôt.",
+        "signOut": "Déconnectez-vous et ouvrez /notes : vous êtes redirigé vers la page de connexion.",
+        "typecheck": "Facultatif : lancez npm run typecheck. La commande se termine sans erreur."
+      }
+    }
+  }
+}

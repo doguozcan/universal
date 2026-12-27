@@ -1,0 +1,12 @@
+{
+  "goHome": "Aller à l’accueil",
+  "tryAgain": "Réessayer",
+  "notFound": {
+    "title": "Page introuvable",
+    "message": "La page que vous recherchez n’existe pas ou a été déplacée."
+  },
+  "server": {
+    "title": "Une erreur est survenue",
+    "message": "Une erreur inattendue s’est produite de notre côté. Veuillez réessayer dans un instant."
+  }
+}

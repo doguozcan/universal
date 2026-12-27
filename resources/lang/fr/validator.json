@@ -1,0 +1,51 @@
+{
+  "shared": {
+    "fields": {
+      "fullName": "nom complet",
+      "email": "e-mail",
+      "password": "mot de passe",
+      "passwordConfirmation": "confirmation du mot de passe",
+      "locale": "langue",
+      "title": "titre",
+      "content": "contenu"
+    },
+    "messages": {
+      "required": "Le champ {field} est obligatoire",
+      "string": "Le champ {field} doit être un texte",
+      "boolean": "Le champ {field} doit être oui ou non",
+      "number": "Le champ {field} doit être un nombre",
+      "email": "Le champ {field} doit être une adresse e-mail valide",
+      "mobile": "Le champ {field} doit être un numéro de mobile valide",
+      "url": "Le champ {field} doit être une URL valide",
+      "uuid": "Le champ {field} doit être un UUID valide",
+      "regex": "Le champ {field} a un format non valide",
+      "alpha": "Le champ {field} ne doit contenir que des lettres",
+      "alphaNumeric": "Le champ {field} ne doit contenir que des lettres et des chiffres",
+      "minLength": "Le champ {field} doit contenir au moins {min, plural, one {# caractère} other {# caractères}}",
+      "maxLength": "Le champ {field} ne doit pas dépasser {max, plural, one {# caractère} other {# caractères}}",
+      "fixedLength": "Le champ {field} doit contenir exactement {size, plural, one {# caractère} other {# caractères}}",
+      "min": "Le champ {field} doit être au moins {min}",
+      "max": "Le champ {field} ne doit pas dépasser {max}",
+      "range": "Le champ {field} doit être compris entre {min} et {max}",
+      "positive": "Le champ {field} doit être positif",
+      "withoutDecimals": "Le champ {field} doit être un nombre entier",
+      "sameAs": "Les champs {field} et {otherField} doivent être identiques",
+      "notSameAs": "Les champs {field} et {otherField} doivent être différents",
+      "confirmed": "Les champs {originalField} et {otherField} doivent être identiques",
+      "in": "La valeur choisie pour {field} n’est pas valide",
+      "notIn": "La valeur choisie pour {field} n’est pas valide",
+      "enum": "La valeur choisie pour {field} n’est pas valide",
+      "accepted": "Le champ {field} doit être accepté",
+      "array": "Le champ {field} doit être une liste",
+      "array.minLength": "Le champ {field} doit contenir au moins {min, plural, one {# élément} other {# éléments}}",
+      "array.maxLength": "Le champ {field} ne doit pas contenir plus de {max, plural, one {# élément} other {# éléments}}",
+      "notEmpty": "Le champ {field} ne doit pas être vide",
+      "distinct": "Le champ {field} contient des valeurs en double",
+      "date": "Le champ {field} doit être une date valide",
+      "date.after": "Le champ {field} doit être une date postérieure à {expectedValue}",
+      "date.before": "Le champ {field} doit être une date antérieure à {expectedValue}",
+      "database.unique": "Cette valeur est déjà utilisée pour {field}",
+      "database.exists": "La valeur choisie pour {field} n’est pas valide"
+    }
+  }
+}

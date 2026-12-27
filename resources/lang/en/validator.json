@@ -1,0 +1,51 @@
+{
+  "shared": {
+    "fields": {
+      "fullName": "full name",
+      "email": "email",
+      "password": "password",
+      "passwordConfirmation": "password confirmation",
+      "locale": "language",
+      "title": "title",
+      "content": "content"
+    },
+    "messages": {
+      "required": "The {field} field is required",
+      "string": "The {field} field must be text",
+      "boolean": "The {field} field must be yes or no",
+      "number": "The {field} field must be a number",
+      "email": "The {field} field must be a valid email address",
+      "mobile": "The {field} field must be a valid mobile phone number",
+      "url": "The {field} field must be a valid URL",
+      "uuid": "The {field} field must be a valid UUID",
+      "regex": "The {field} field has an invalid format",
+      "alpha": "The {field} field must contain only letters",
+      "alphaNumeric": "The {field} field must contain only letters and numbers",
+      "minLength": "The {field} field must have at least {min, plural, one {# character} other {# characters}}",
+      "maxLength": "The {field} field must not have more than {max, plural, one {# character} other {# characters}}",
+      "fixedLength": "The {field} field must have exactly {size, plural, one {# character} other {# characters}}",
+      "min": "The {field} field must be at least {min}",
+      "max": "The {field} field must not be greater than {max}",
+      "range": "The {field} field must be between {min} and {max}",
+      "positive": "The {field} field must be positive",
+      "withoutDecimals": "The {field} field must be a whole number",
+      "sameAs": "The {field} and {otherField} fields must be the same",
+      "notSameAs": "The {field} and {otherField} fields must be different",
+      "confirmed": "The {originalField} and {otherField} fields must be the same",
+      "in": "The selected {field} is invalid",
+      "notIn": "The selected {field} is invalid",
+      "enum": "The selected {field} is invalid",
+      "accepted": "The {field} field must be accepted",
+      "array": "The {field} field must be a list",
+      "array.minLength": "The {field} field must have at least {min, plural, one {# item} other {# items}}",
+      "array.maxLength": "The {field} field must not have more than {max, plural, one {# item} other {# items}}",
+      "notEmpty": "The {field} field must not be empty",
+      "distinct": "The {field} field has duplicate values",
+      "date": "The {field} field must be a valid date",
+      "date.after": "The {field} field must be a date after {expectedValue}",
+      "date.before": "The {field} field must be a date before {expectedValue}",
+      "database.unique": "This {field} is already in use",
+      "database.exists": "The selected {field} is invalid"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "title": "İlk özelliğinizi geliştirin: Notlar",
+  "description": "Giriş yapan kullanıcıların kendi notlarını oluşturup sildiği bir sayfa eklemek için bu adımları izleyin. Tamamladığınız adımı işaretleyin.",
+  "progress": "{done} / {total} tamamlandı",
+  "step": "{number}. adım",
+  "expected": "Beklenen:",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "copyCommand": "Komutu kopyala",
+  "steps": {
+    "model": {
+      "title": "Note modelini, migration, controller ve transformer dosyalarını oluşturun",
+      "description": "Terminalde, projenin kök klasöründe çalıştırın.",
+      "result": "Dört \"DONE: create\" satırı: app/models/note.ts, database/migrations/<timestamp>_create_notes_table.ts, app/transformers/note_transformer.ts ve app/controllers/notes_controller.ts."
+    },
+    "migration": {
+      "title": "notes tablosunu tanımlayın",
+      "description": "Oluşturulan migration içeriğini değiştirin; her notun bir sahibi, başlığı ve isteğe bağlı bir metni olsun. Bir kullanıcı silinince notları da silinir."
+    },
+    "migrate": {
+      "title": "Tabloyu oluşturun",
+      "description": "Migration işlemini tmp/db.sqlite3 içindeki SQLite veritabanında çalıştırır.",
+      "result": "\"Schema classes generated\". database/schema.ts artık id, userId, title, content, createdAt ve updatedAt alanlarına sahip bir NoteSchema sınıfı içerir; app/models/note.ts bu sınıfı zaten genişletir."
+    },
+    "validator": {
+      "title": "Form verisini doğrulayın",
+      "description": "Bir validator oluşturun, sonra içeriğini değiştirin. Başlık 3 ile 100 karakter arasında olmalıdır."
+    },
+    "transformer": {
+      "title": "Ön yüze ne gideceğini seçin",
+      "description": "Transformer, sayfaya hangi alanların gönderileceğini seçer. Geliştirme sunucusu bunu Vue içinde kullanabileceğiniz bir Data.Note tipine dönüştürür."
+    },
+    "controller": {
+      "title": "Controller dosyasını yazın",
+      "description": "Giriş yapan kullanıcının notlarını listeleyin, not oluşturun ve silin. Her sorgu auth.user ile sınırlıdır; kimse başkasının notunu göremez veya silemez."
+    },
+    "routes": {
+      "title": "Rotaları tanımlayın",
+      "description": "Bu üç satırı middleware.auth() kullanan grubun içine, sign-out rotasının hemen altına ekleyin.",
+      "result": "node ace list:routes çıktısında notes.index, notes.store ve notes.destroy görünür."
+    },
+    "translations": {
+      "title": "Metinleri ekleyin",
+      "description": "Bu üç çeviri dosyasını oluşturun. Sonra t() yeni anahtarları tanısın diye notes grubunu Messages tipine ekleyin ve geliştirme sunucusunu yeniden başlatın; çeviri dosyaları açılışta okunur."
+    },
+    "page": {
+      "title": "Sayfayı oluşturun",
+      "description": "Sayfayı oluşturun (komut onu controller ile eşleşecek şekilde notes/index.vue olarak kaydeder), sonra içeriğini değiştirin. Sayfa, Inertia’nın useForm fonksiyonunu Nuxt UI’ın UForm, UInput ve UTextarea bileşenleriyle, çöp kutusu düğmesi için de router.delete kullanır."
+    },
+    "menu": {
+      "title": "Gezinme çubuğuna bağlantı ekleyin",
+      "description": "Notlar bağlantısının üst menüde ve mobil menüde görünmesi için bu öğeyi items dizisine, Panel öğesinin hemen ardına ekleyin."
+    },
+    "tryIt": {
+      "title": "Tarayıcıda deneyin",
+      "description": "http://localhost:3333/notes adresini açın (veya gezinme çubuğunda Notlar bağlantısına tıklayın) ve her davranışı kontrol edin.",
+      "checks": {
+        "tooShort": "Başlığa \"Hi\" yazıp kaydedin: alan kırmızıya döner, hata kendi dilinizde görünür ve hiçbir şey kaydedilmez.",
+        "create": "Daha uzun bir başlık ve biraz içerik girip kaydedin: \"Not oluşturuldu!\" bildirimi görünür, form temizlenir ve not, tarihiyle birlikte aşağıda listelenir.",
+        "delete": "Nottaki çöp kutusu simgesine tıklayın: \"Not silindi!\" bildirimi görünür ve liste yeniden boşalır.",
+        "language": "Üst menüden dili değiştirin: metinler ve tarih hemen o dile geçer.",
+        "signOut": "Çıkış yapıp /notes adresini açın: giriş sayfasına yönlendirilirsiniz.",
+        "typecheck": "İsteğe bağlı: npm run typecheck komutunu çalıştırın. Hatasız tamamlanır."
+      }
+    }
+  }
+}

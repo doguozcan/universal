@@ -1,0 +1,51 @@
+{
+  "shared": {
+    "fields": {
+      "fullName": "Ad soyad",
+      "email": "E-posta",
+      "password": "Şifre",
+      "passwordConfirmation": "Şifre tekrarı",
+      "locale": "Dil",
+      "title": "Başlık",
+      "content": "İçerik"
+    },
+    "messages": {
+      "required": "{field} alanı zorunludur",
+      "string": "{field} alanı metin olmalıdır",
+      "boolean": "{field} alanı evet veya hayır olmalıdır",
+      "number": "{field} alanı sayı olmalıdır",
+      "email": "{field} alanı geçerli bir e-posta adresi olmalıdır",
+      "mobile": "{field} alanı geçerli bir cep telefonu numarası olmalıdır",
+      "url": "{field} alanı geçerli bir URL olmalıdır",
+      "uuid": "{field} alanı geçerli bir UUID olmalıdır",
+      "regex": "{field} alanı geçersiz bir biçimde",
+      "alpha": "{field} alanı yalnızca harf içermelidir",
+      "alphaNumeric": "{field} alanı yalnızca harf ve rakam içermelidir",
+      "minLength": "{field} alanı en az {min} karakter olmalıdır",
+      "maxLength": "{field} alanı en fazla {max} karakter olmalıdır",
+      "fixedLength": "{field} alanı tam {size} karakter olmalıdır",
+      "min": "{field} alanı en az {min} olmalıdır",
+      "max": "{field} alanı en fazla {max} olmalıdır",
+      "range": "{field} alanı {min} ile {max} arasında olmalıdır",
+      "positive": "{field} alanı pozitif olmalıdır",
+      "withoutDecimals": "{field} alanı tam sayı olmalıdır",
+      "sameAs": "{field} ve {otherField} alanları aynı olmalıdır",
+      "notSameAs": "{field} ve {otherField} alanları farklı olmalıdır",
+      "confirmed": "{originalField} ve {otherField} alanları aynı olmalıdır",
+      "in": "Seçilen {field} geçersiz",
+      "notIn": "Seçilen {field} geçersiz",
+      "enum": "Seçilen {field} geçersiz",
+      "accepted": "{field} alanı kabul edilmelidir",
+      "array": "{field} alanı liste olmalıdır",
+      "array.minLength": "{field} alanı en az {min} öğe içermelidir",
+      "array.maxLength": "{field} alanı en fazla {max} öğe içermelidir",
+      "notEmpty": "{field} alanı boş olmamalıdır",
+      "distinct": "{field} alanı yinelenen değerler içeriyor",
+      "date": "{field} alanı geçerli bir tarih olmalıdır",
+      "date.after": "{field} alanı {expectedValue} sonrası bir tarih olmalıdır",
+      "date.before": "{field} alanı {expectedValue} öncesi bir tarih olmalıdır",
+      "database.unique": "Bu {field} zaten kullanılıyor",
+      "database.exists": "Seçilen {field} geçersiz"
+    }
+  }
+}

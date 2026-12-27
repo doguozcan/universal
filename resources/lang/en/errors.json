@@ -1,0 +1,6 @@
+{
+  "E_INVALID_CREDENTIALS": "Invalid email or password.",
+  "E_UNAUTHORIZED_ACCESS": "Please sign in to continue.",
+  "E_BAD_CSRF_TOKEN": "Your session has expired. Please try again.",
+  "E_VALIDATION_ERROR": "{count, plural, one {# field needs} other {# fields need}} your attention."
+}

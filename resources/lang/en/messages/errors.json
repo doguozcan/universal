@@ -1,0 +1,12 @@
+{
+  "goHome": "Go to home page",
+  "tryAgain": "Try again",
+  "notFound": {
+    "title": "Not found",
+    "message": "The page you are looking for does not exist or has been moved."
+  },
+  "server": {
+    "title": "Something went wrong",
+    "message": "An unexpected error occurred on our side. Please try again in a moment."
+  }
+}
