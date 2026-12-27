@@ -1,6 +1,6 @@
 # Universal
 
-A multilingual starter kit for building applications with the IVAN stack.
+A multilingual starter kit for building applications with the [IVAN stack](https://github.com/doguozcan/ivan).
 
 # Tech Stack
 
