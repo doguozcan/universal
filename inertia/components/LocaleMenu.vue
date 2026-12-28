@@ -7,7 +7,11 @@ import { useTranslation } from '~/composables/useTranslation'
 const page = usePage()
 const { t } = useTranslation()
 
-function change(locale: string) {
+function updateLocale(locale: string) {
+  if (locale === page.props.locale) {
+    return
+  }
+
   router.put(urlFor('locale.update'), { locale }, { preserveScroll: true })
 }
 </script>
@@ -17,6 +21,6 @@ function change(locale: string) {
     :model-value="page.props.locale"
     :locales="locales"
     :aria-label="t('messages.nav.language')"
-    @update:model-value="change"
+    @update:model-value="updateLocale"
   />
 </template>
