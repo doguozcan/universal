@@ -1,7 +1,7 @@
 {
   "badge": "Starter kit",
   "title": "Build faster with Universal",
-  "tagline": "A modern full-stack starter that speaks English, Turkish and French.",
+  "tagline": "A modern, multilingual full-stack starter built with the IVAN stack.",
   "stack": {
     "inertia": "A seamless bridge between Adonis and Vue, enabling SPA experiences with server-side routing.",
     "vue": "An approachable, performant, and versatile framework for building reactive user interfaces.",
