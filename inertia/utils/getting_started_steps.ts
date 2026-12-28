@@ -191,16 +191,28 @@ export default class NotesController {
   "deleted": "Note supprimée !"
 }`,
       },
+    ],
+  },
+  {
+    title: 'messages.guide.steps.messageKeys.title',
+    description: 'messages.guide.steps.messageKeys.description',
+    snippets: [
       {
         file: 'inertia/composables/useTranslation.ts',
         code: `import type notes from '../../resources/lang/en/messages/notes.json'
 
 type Messages = {
-  // ...
+  auth: typeof auth
+  dashboard: typeof dashboard
+  errors: typeof errors
+  guide: typeof guide
+  home: typeof home
+  nav: typeof nav
   notes: typeof notes
 }`,
       },
     ],
+    result: 'messages.guide.steps.messageKeys.result',
   },
   {
     title: 'messages.guide.steps.page.title',

@@ -41,7 +41,12 @@
     },
     "translations": {
       "title": "Metinleri ekleyin",
-      "description": "Bu üç çeviri dosyasını oluşturun. Sonra t() yeni anahtarları tanısın diye notes grubunu Messages tipine ekleyin ve geliştirme sunucusunu yeniden başlatın; çeviri dosyaları açılışta okunur."
+      "description": "Bu üç çeviri dosyasını oluşturun, sonra geliştirme sunucusunu yeniden başlatın; çeviri dosyaları açılışta okunur."
+    },
+    "messageKeys": {
+      "title": "Metinleri useTranslation içinde tanımlayın",
+      "description": "t() yeni anahtarları tanısın diye import satırını diğerlerinin altına ekleyin ve Messages tipini bununla değiştirin.",
+      "result": "t() artık messages.notes.title anahtarını kabul eder. Bu adım atlanırsa TypeScript, anahtarın MessageKey tipine atanamadığını bildirir."
     },
     "page": {
       "title": "Sayfayı oluşturun",

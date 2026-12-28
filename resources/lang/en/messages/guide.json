@@ -41,7 +41,12 @@
     },
     "translations": {
       "title": "Add the texts",
-      "description": "Create these three translation files. Then add notes to the Messages type, so that t() knows the new keys, and restart the dev server: translation files are read at startup."
+      "description": "Create these three translation files, then restart the dev server: translation files are read at startup."
+    },
+    "messageKeys": {
+      "title": "Register the texts in useTranslation",
+      "description": "Add the import below the other ones and replace the Messages type, so that t() knows the new keys.",
+      "result": "t() accepts messages.notes.title. Without this step, TypeScript reports that it is not assignable to parameter of type MessageKey."
     },
     "page": {
       "title": "Build the page",

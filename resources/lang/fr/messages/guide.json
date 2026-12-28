@@ -41,7 +41,12 @@
     },
     "translations": {
       "title": "Ajoutez les textes",
-      "description": "Créez ces trois fichiers de traduction. Ajoutez ensuite notes au type Messages pour que t() connaisse les nouvelles clés, puis redémarrez le serveur de développement : les traductions sont lues au démarrage."
+      "description": "Créez ces trois fichiers de traduction, puis redémarrez le serveur de développement : les traductions sont lues au démarrage."
+    },
+    "messageKeys": {
+      "title": "Déclarez les textes dans useTranslation",
+      "description": "Ajoutez l’import sous les autres et remplacez le type Messages pour que t() connaisse les nouvelles clés.",
+      "result": "t() accepte messages.notes.title. Sans cette étape, TypeScript signale que la clé n’est pas assignable au type MessageKey."
     },
     "page": {
       "title": "Créez la page",
